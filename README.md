@@ -1,3 +1,5 @@
+<img src="./agribusiness-harvest.jpg" alt="A combine harvesting golden grain alongside green fields in the Brazilian Cerrado" width="100%">
+
 # Agribusiness equity research
 
 I’m **Guilherme Palhares**, Head of LatAm Agribusiness, Food & Beverage Equity Research at Santander. I oversee our sector teams in Brazil and Mexico. From São Paulo, I led our expansion into U.S. proteins as our teams grew coverage from **5 to 20 companies** across Latin America and the United States.
