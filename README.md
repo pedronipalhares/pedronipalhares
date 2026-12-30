@@ -6,7 +6,7 @@
 
 Based in São Paulo, I lead a four-person team across Brazil and Mexico, with functional oversight in Mexico. I led our expansion into U.S. proteins as we grew coverage from **5 to 20 companies** across Latin America and the United States.
 
-[Website](https://guilhermepalhares.com/) · [LinkedIn](https://www.linkedin.com/in/pedronipalhares/) · [Press](https://guilhermepalhares.com/press/) · [Research catalog](https://github.com/pedronipalhares/equity-research-pipelines)
+[Website](https://guilhermepalhares.com/) · [guilherme@guilhermepalhares.com](mailto:guilherme@guilhermepalhares.com) · [LinkedIn](https://www.linkedin.com/in/pedronipalhares/) · [Press](https://guilhermepalhares.com/press/) · [Research catalog](https://github.com/pedronipalhares/equity-research-pipelines)
 
 ## How I lead research
 
