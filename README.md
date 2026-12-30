@@ -1,12 +1,31 @@
 <img src="./agribusiness-harvest.jpg" alt="A combine harvesting golden grain alongside green fields in the Brazilian Cerrado" width="100%">
 
-# Agribusiness equity research
+# Guilherme Palhares
 
-I’m **Guilherme Palhares**, Head of LatAm Agribusiness, Food & Beverage Equity Research at Santander. I oversee our sector teams in Brazil and Mexico. From São Paulo, I led our expansion into U.S. proteins as our teams grew coverage from **5 to 20 companies** across Latin America and the United States.
+**Head of LatAm Agribusiness, Food & Beverage Equity Research at Santander CIB**
 
-My research connects global trade flows to company earnings. When grain buyers shift orders from the U.S. to Brazil, feed costs can move in opposite directions for poultry producers in the two countries. For a company operating in both, the question is how much of that shift reaches consolidated margins.
+Based in São Paulo, I lead a four-person team across Brazil and Mexico, with functional oversight in Mexico. I led our expansion into U.S. proteins as we grew coverage from **5 to 20 companies** across Latin America and the United States.
 
-## Public research tools
+[Website](https://guilhermepalhares.com/) · [LinkedIn](https://www.linkedin.com/in/pedronipalhares/) · [Press](https://guilhermepalhares.com/press/) · [Research catalog](https://github.com/pedronipalhares/equity-research-pipelines)
+
+## How I lead research
+
+I ask analysts to explain what would change their view. When beef production rises, for example, I want to know whether plants processed more cattle or each animal yielded more meat. The distinction changes how we model capacity utilization.
+
+I used AI-assisted coding to build Sector Dash, which our team uses in investor meetings. On Palha Talks, our weekly investor briefing, we open with the investment conclusion and use live data to challenge the assumptions behind it.
+
+## [149 public Python projects across 11 sectors](https://github.com/pedronipalhares/equity-research-pipelines)
+
+Three examples show how I connect industry data to company results. Each includes a primary source, a calculation you can run and a question to take back to the model.
+
+| Market | Research question |
+| --- | --- |
+| U.S. pork | [Why did two Smithfield businesses with similar sales earn operating margins of 14.5% and 1.7%?](https://github.com/pedronipalhares/equity-research-pipelines/blob/main/RESEARCH.md#smithfield-foods) |
+| Brazilian beef | [How much of a 15% increase in beef output came from heavier cattle?](https://github.com/pedronipalhares/equity-research-pipelines/blob/main/RESEARCH.md#brazilian-beef) |
+| Global produce | [Did a 50% increase in Mission Produce’s avocado volume mean demand grew that fast?](https://github.com/pedronipalhares/equity-research-pipelines/blob/main/RESEARCH.md#mission-produce) |
+
+<details>
+<summary>More tools for Brazilian agriculture</summary>
 
 | Research question | Python project |
 | --- | --- |
@@ -15,14 +34,8 @@ My research connects global trade flows to company earnings. When grain buyers s
 | How much of the crop have growers sold relative to the harvest? | [IMEA · Mato Grosso](https://github.com/pedronipalhares/IMEA) |
 | Is a planting delay local or widespread? | [CONAB · Crop progress](https://github.com/pedronipalhares/conab) |
 
-### How a 16% drop can hide a 5% increase
+</details>
 
-Suppose a country ships 500,000 tonnes in five working days, then 420,000 in four. Weekly exports fell **16%**, but shipments per working day rose **5%**, from 100,000 to 105,000 tonnes. The SECEX tool separates weekly shipments from cumulative totals and accounts for working days. Before cutting a demand forecast, I’d check whether the higher daily pace held once the holiday passed.
+Analyst coverage lists · [Tyson Foods](https://ir.tyson.com/stock-info/sell-side-analysts/default.aspx) · [Pilgrim’s Pride](https://ir.pilgrims.com/stock-information/analyst-coverage)
 
-## How I lead research
-
-I used AI-assisted coding to build Sector Dash, a tool our team uses to explore data during investor meetings. On Palha Talks, our weekly investor briefing, we open with the investment conclusion and use live data to test the assumptions behind it. I ask analysts to identify the strongest competing explanation and the evidence that would change their view.
-
-[LinkedIn](https://www.linkedin.com/in/pedronipalhares/) · [Tyson Foods analyst list](https://ir.tyson.com/stock-info/sell-side-analysts/default.aspx) · [Pilgrim’s Pride analyst list](https://ir.pilgrims.com/stock-information/analyst-coverage)
-
-_These are personal projects using public data. The examples are illustrative and do not represent Santander research or investment recommendations._
+_These are personal projects using public data. The examples do not represent Santander research or investment recommendations._
